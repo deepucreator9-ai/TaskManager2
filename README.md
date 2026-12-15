@@ -1,6 +1,6 @@
 # Task Manager 2.0
 
-A zero-dependency, 30–60 FPS terminal system & network watchdog for Windows, written in PowerShell 7 with an inline-compiled C# Win32 engine.
+A Terminal DashBoard same thing like task manager but it doesn't hide anything from you, high fps and cooler 😎
 
 Windows Task Manager shows you surface-level CPU and RAM numbers while hiding the things that actually matter: which `.exe` is talking to which remote server right now, how many KB/s each PID is pushing, what quietly registered itself to survive a reboot, and how to freeze or cut off a process without digging through four different Control Panel windows. This replaces that with one keyboard-driven terminal dashboard.
 
